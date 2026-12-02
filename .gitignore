@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.tooling
+
+# 本地构建/运行缓存
+.kotlin/
+.screenshots/
+.trae-html-share-packages/

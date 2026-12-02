@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">一隅</string>
+    <string name="widget_clock">一隅 · 指针时钟</string>
+    <string name="widget_alarm">一隅 · 闹钟</string>
+    <string name="widget_weather">一隅 · 天气</string>
+    <string name="widget_media">一隅 · 媒体</string>
+    <string name="widget_agenda">一隅 · 日程</string>
+    <string name="widget_news">一隅 · 新闻流</string>
+    <string name="widget_battery">一隅 · 电池</string>
+</resources>
